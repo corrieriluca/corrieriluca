@@ -27,9 +27,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1206](https://github.com/padok-team/burrito/issues/1206#issuecomment-7047498842) in [padok-team/burrito](https://github.com/padok-team/burrito)
-2. ❌ Merged PR [#1218](undefined) in [padok-team/burrito](https://github.com/padok-team/burrito)
-3. 💪 Opened PR [#1218](undefined) in [padok-team/burrito](https://github.com/padok-team/burrito)
-4. 🗣 Commented on [#1202](https://github.com/padok-team/burrito/pull/1202#issuecomment-7046089517) in [padok-team/burrito](https://github.com/padok-team/burrito)
-5. ❌ Closed PR [#1202](undefined) in [padok-team/burrito](https://github.com/padok-team/burrito)
+1. 🗣 Commented on [#1207](https://github.com/padok-team/burrito/issues/1207#issuecomment-7045776686) in [padok-team/burrito](https://github.com/padok-team/burrito)
+2. 🗣 Commented on [#1206](https://github.com/padok-team/burrito/issues/1206#issuecomment-7045695383) in [padok-team/burrito](https://github.com/padok-team/burrito)
+3. 🗣 Commented on [#1206](https://github.com/padok-team/burrito/issues/1206#issuecomment-7047498842) in [padok-team/burrito](https://github.com/padok-team/burrito)
+4. ❌ Merged PR [#1218](undefined) in [padok-team/burrito](https://github.com/padok-team/burrito)
+5. 💪 Opened PR [#1218](undefined) in [padok-team/burrito](https://github.com/padok-team/burrito)
 <!--END_SECTION:activity-->
