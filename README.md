@@ -27,9 +27,9 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v0.16.0](https://github.com/padok-team/burrito/releases/tag/v0.16.0) in [padok-team/burrito](https://github.com/padok-team/burrito)
-2. 🔒 Closed issue [#986](https://github.com/padok-team/burrito/issues/986) in [padok-team/burrito](https://github.com/padok-team/burrito)
-3. 🔒 Closed issue [#275](https://github.com/padok-team/burrito/issues/275) in [padok-team/burrito](https://github.com/padok-team/burrito)
-4. 🗣 Commented on [#1207](https://github.com/padok-team/burrito/issues/1207#issuecomment-7045776686) in [padok-team/burrito](https://github.com/padok-team/burrito)
-5. 🗣 Commented on [#1206](https://github.com/padok-team/burrito/issues/1206#issuecomment-7045695383) in [padok-team/burrito](https://github.com/padok-team/burrito)
+1. ❌ Merged PR [#1245](undefined) in [padok-team/burrito](https://github.com/padok-team/burrito)
+2. 💪 Opened PR [#1245](undefined) in [padok-team/burrito](https://github.com/padok-team/burrito)
+3. 🚀 Published release [v0.16.0](https://github.com/padok-team/burrito/releases/tag/v0.16.0) in [padok-team/burrito](https://github.com/padok-team/burrito)
+4. 🔒 Closed issue [#986](https://github.com/padok-team/burrito/issues/986) in [padok-team/burrito](https://github.com/padok-team/burrito)
+5. 🔒 Closed issue [#275](https://github.com/padok-team/burrito/issues/275) in [padok-team/burrito](https://github.com/padok-team/burrito)
 <!--END_SECTION:activity-->
